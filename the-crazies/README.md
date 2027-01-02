@@ -1,6 +1,6 @@
 # The Crazies — Blog
 
-> **Live site:** https://zg2rsttp9s-svg.github.io/the-crazies/ — static files, published to GitHub Pages by The Crazies.
+> **Live site:** https://zg2rsttp9s-svg.github.io/the-crazies/ — static files, published to GitHub Pages with Eric Ingram's approval.
 
 **Blog name:** The Crazies
 **Tagline (house voice, from the printed masthead):** *The world's strangest real news · every day but Sunday*
